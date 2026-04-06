@@ -1,0 +1,15 @@
+{
+    "best_score": 0.9019607843137255,
+    "best_params": {
+        "classifier__l2_regularization": 0.0,
+        "classifier__learning_rate": 0.2,
+        "classifier__max_depth": 3,
+        "classifier__max_iter": 100,
+        "feature_engineering": "PCA(n_components=20)"
+    },
+    "model_type": "gb",
+    "grid_strategy": null,
+    "saved_model_path": "models\\gb_device1_best.joblib",
+    "num_models_tried": 7,
+    "pca_components_used": 20
+}

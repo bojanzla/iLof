@@ -1,0 +1,14 @@
+{
+    "best_score": 0.8557692307692307,
+    "best_params": {
+        "classifier__C": 10,
+        "classifier__penalty": "l2",
+        "classifier__solver": "lbfgs",
+        "feature_engineering": "passthrough"
+    },
+    "model_type": "logistic",
+    "grid_strategy": "prefer_clean_interp",
+    "saved_model_path": "models\\logistic_prefer_clean_interp_cca50_best.joblib",
+    "num_models_tried": 4,
+    "pca_components_used": null
+}

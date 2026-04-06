@@ -1,0 +1,14 @@
+{
+    "best_score": 0.9803921568627451,
+    "best_params": {
+        "classifier__max_depth": 8,
+        "classifier__min_samples_split": 2,
+        "classifier__n_estimators": 500,
+        "feature_engineering": "SelectKBest()"
+    },
+    "model_type": "rf",
+    "grid_strategy": null,
+    "saved_model_path": "models\\rf_device1_best.joblib",
+    "num_models_tried": 7,
+    "pca_components_used": null
+}

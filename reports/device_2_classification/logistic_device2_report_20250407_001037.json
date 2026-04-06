@@ -1,0 +1,14 @@
+{
+    "best_score": 0.75,
+    "best_params": {
+        "classifier__C": 10,
+        "classifier__penalty": "l2",
+        "classifier__solver": "lbfgs",
+        "feature_engineering": "SelectKBest()"
+    },
+    "model_type": "logistic",
+    "grid_strategy": null,
+    "saved_model_path": "models\\logistic_device2_best.joblib",
+    "num_models_tried": 28,
+    "pca_components_used": null
+}

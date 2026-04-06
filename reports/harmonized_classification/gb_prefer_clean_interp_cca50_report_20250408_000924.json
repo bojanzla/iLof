@@ -1,0 +1,15 @@
+{
+    "best_score": 0.8942307692307693,
+    "best_params": {
+        "classifier__l2_regularization": 0.0,
+        "classifier__learning_rate": 0.1,
+        "classifier__max_depth": 4,
+        "classifier__max_iter": 100,
+        "feature_engineering": "passthrough"
+    },
+    "model_type": "gb",
+    "grid_strategy": "prefer_clean_interp",
+    "saved_model_path": "models\\gb_prefer_clean_interp_cca50_best.joblib",
+    "num_models_tried": 36,
+    "pca_components_used": null
+}

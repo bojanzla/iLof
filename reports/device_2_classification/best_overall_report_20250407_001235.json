@@ -1,0 +1,12 @@
+{
+    "best_score": 0.8653846153846154,
+    "best_params": {
+        "classifier__l2_regularization": 0.0,
+        "classifier__learning_rate": 0.2,
+        "classifier__max_depth": 3,
+        "classifier__max_iter": 100,
+        "feature_engineering": "SelectKBest()"
+    },
+    "model_type": "gb",
+    "saved_model_path": "models/gb_best.skops"
+}

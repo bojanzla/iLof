@@ -1,0 +1,14 @@
+{
+    "best_score": 0.6752136752136753,
+    "best_params": {
+        "classifier__max_depth": 2,
+        "classifier__min_samples_split": 2,
+        "classifier__n_estimators": 100,
+        "feature_engineering": "PCA(n_components=10)"
+    },
+    "model_type": "rf",
+    "grid_strategy": "prefer_dense",
+    "saved_model_path": "models\\rf_prefer_dense_cross_device_best.joblib",
+    "num_models_tried": 126,
+    "pca_components_used": 10
+}

@@ -1,0 +1,15 @@
+{
+    "best_score": 0.7435897435897436,
+    "best_params": {
+        "classifier__l2_regularization": 0.0,
+        "classifier__learning_rate": 0.01,
+        "classifier__max_depth": 2,
+        "classifier__max_iter": 20,
+        "feature_engineering": "LDATransformer()"
+    },
+    "model_type": "gb",
+    "grid_strategy": "neutral",
+    "saved_model_path": "models\\gb_neutral_cross_device_best.joblib",
+    "num_models_tried": 252,
+    "pca_components_used": null
+}

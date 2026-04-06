@@ -1,0 +1,14 @@
+{
+    "best_score": 0.7521367521367521,
+    "best_params": {
+        "classifier__C": 0.1,
+        "classifier__penalty": "l2",
+        "classifier__solver": "lbfgs",
+        "feature_engineering": "LDATransformer()"
+    },
+    "model_type": "logistic",
+    "grid_strategy": "neutral",
+    "saved_model_path": "models\\logistic_neutral_cross_device_best.joblib",
+    "num_models_tried": 28,
+    "pca_components_used": null
+}

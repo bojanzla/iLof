@@ -1,0 +1,15 @@
+{
+    "best_score": 0.717948717948718,
+    "best_params": {
+        "classifier__C": 0.1,
+        "classifier__gamma": "scale",
+        "classifier__kernel": "rbf",
+        "classifier__probability": true,
+        "feature_engineering": "LDATransformer()"
+    },
+    "model_type": "svm",
+    "grid_strategy": "neutral",
+    "saved_model_path": "models\\svm_neutral_cross_device_best.joblib",
+    "num_models_tried": 42,
+    "pca_components_used": null
+}

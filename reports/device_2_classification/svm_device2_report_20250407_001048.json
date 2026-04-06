@@ -1,0 +1,15 @@
+{
+    "best_score": 0.8076923076923077,
+    "best_params": {
+        "classifier__C": 10,
+        "classifier__gamma": "scale",
+        "classifier__kernel": "rbf",
+        "classifier__probability": true,
+        "feature_engineering": "SelectKBest()"
+    },
+    "model_type": "svm",
+    "grid_strategy": null,
+    "saved_model_path": "models\\svm_device2_best.joblib",
+    "num_models_tried": 42,
+    "pca_components_used": null
+}

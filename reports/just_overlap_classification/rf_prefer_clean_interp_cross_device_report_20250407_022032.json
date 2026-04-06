@@ -1,0 +1,14 @@
+{
+    "best_score": 0.6752136752136753,
+    "best_params": {
+        "classifier__max_depth": 2,
+        "classifier__min_samples_split": 5,
+        "classifier__n_estimators": 200,
+        "feature_engineering": "PCA(n_components=20)"
+    },
+    "model_type": "rf",
+    "grid_strategy": "prefer_clean_interp",
+    "saved_model_path": "models\\rf_prefer_clean_interp_cross_device_best.joblib",
+    "num_models_tried": 126,
+    "pca_components_used": 20
+}

@@ -1,0 +1,14 @@
+{
+    "best_score": 0.8846153846153846,
+    "best_params": {
+        "classifier__max_depth": 6,
+        "classifier__min_samples_split": 2,
+        "classifier__n_estimators": 200,
+        "feature_engineering": "passthrough"
+    },
+    "model_type": "rf",
+    "grid_strategy": "prefer_clean_interp",
+    "saved_model_path": "models\\rf_prefer_clean_interp_cca50_best.joblib",
+    "num_models_tried": 18,
+    "pca_components_used": null
+}

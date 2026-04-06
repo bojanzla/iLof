@@ -1,0 +1,14 @@
+{
+    "best_score": 0.7435897435897436,
+    "best_params": {
+        "classifier__max_depth": 2,
+        "classifier__min_samples_split": 2,
+        "classifier__n_estimators": 20,
+        "feature_engineering": "LDATransformer()"
+    },
+    "model_type": "rf",
+    "grid_strategy": "neutral",
+    "saved_model_path": "models\\rf_neutral_cross_device_best.joblib",
+    "num_models_tried": 126,
+    "pca_components_used": null
+}

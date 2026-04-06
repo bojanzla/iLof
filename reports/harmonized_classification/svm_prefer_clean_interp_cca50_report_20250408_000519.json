@@ -1,0 +1,15 @@
+{
+    "best_score": 0.8653846153846154,
+    "best_params": {
+        "classifier__C": 10,
+        "classifier__gamma": "scale",
+        "classifier__kernel": "rbf",
+        "classifier__probability": true,
+        "feature_engineering": "passthrough"
+    },
+    "model_type": "svm",
+    "grid_strategy": "prefer_clean_interp",
+    "saved_model_path": "models\\svm_prefer_clean_interp_cca50_best.joblib",
+    "num_models_tried": 6,
+    "pca_components_used": null
+}
